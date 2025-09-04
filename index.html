@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo de Cortinas — Flipbook</title>
+
+  <!-- (Opcional) CSS base do PageFlip -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/page-flip/src/Style/stPageFlip.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Catálogo — Estilos de Cortinas</h1>
+    <p class="lead">Navegue como um mostruário físico: clique ou arraste a borda da página.</p>
+
+    <div class="book-shell">
+      <div id="book" class="flip-book">
+        <!-- Capa -->
+        <div class="page" data-density="hard">
+          <div class="page-content">
+            <span class="chip">Coleção 2025</span>
+            <h2>Bem-vindo ao Mostruário</h2>
+            <p>Descubra tecidos, trilhos e acabamentos para cada ambiente.</p>
+            <div class="btns">
+              <button class="btn primary" onclick="pf.flipNext()">Ver catálogo</button>
+              <button class="btn" onclick="pf.turnToPage(3)">Ir para Sala de Estar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Página 1 -->
+        <div class="page">
+          <div class="page-content">
+            <h2>Cortina Blackout</h2>
+            <img class="img" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop" alt="">
+            <p>Ideal para quartos e home-theaters. Bloqueio de luz e conforto térmico.</p>
+            <span class="chip">Blackout . Wave . Trilho suíço</span>
+          </div>
+        </div>
+
+        <!-- Página 2 -->
+        <div class="page">
+          <div class="page-content">
+            <h2>Cortina de Teatro</h2>
+            <img class="img" src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?q=80&w=1200&auto=format&fit=crop" alt="">
+            <p>Veludos densos com caimento dramático e excelente acústica.</p>
+            <span class="chip">Veludo . Sob medida</span>
+          </div>
+        </div>
+
+        <!-- Página 3 -->
+        <div class="page">
+          <div class="page-content">
+            <h2>Living / Sala de Estar</h2>
+            <img class="img" src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop" alt="">
+            <p>Voal, linho e blend off-white para luz suave e elegante.</p>
+            <span class="chip">Voal . Linho . Argolas ou trilho</span>
+          </div>
+        </div>
+
+        <!-- Contracapa -->
+        <div class="page" data-density="hard">
+          <div class="page-content">
+            <h2>Ficou interessado?</h2>
+            <p>Agende uma visita técnica ou peça amostras.</p>
+            <div class="btns">
+              <a class="btn primary" href="#orcamento">Solicitar orçamento</a>
+              <button class="btn" onclick="pf.turnToPage(0)">Voltar à capa</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Script do PageFlip: usa o bundle que expõe `PageFlip` no window -->
+  <script src="https://cdn.jsdelivr.net/npm/page-flip/dist/js/page-flip.browser.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
